@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0dfddc3889c6248b3031154a282aec, type: 3}
+  m_Name: SwordmenData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Swordmen
+  unitPrefab: {fileID: 7549557191775588249, guid: 8bc5b1258cc17a14bb81c4706ff34510, type: 3}
+  energyCost: 1
